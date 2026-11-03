@@ -1,19 +1,29 @@
 {
   "$comment": "Written by tools/publish.mjs. Installed AR apps read apps[<code>].version and apk_url to offer updates.",
-  "updated_at": "2026-10-29T12:27:29.450Z",
+  "updated_at": "2026-11-03T15:45:19.030Z",
   "apps": {
     "survey": {
       "name": "BRIEF",
-      "tagline": "Plant electrical survey — panels, motors, APFC and energy sources",
+      "tagline": "Site walk-through: panels, motors, APFC, name-plates and energy sources",
       "icon": "apps/survey/icon.png",
-      "version": "0.1.4",
-      "file": "ar-brief-v0.1.4.apk",
-      "apk_url": "https://ops.arenergyservices.in/apps/apps/survey/ar-brief-v0.1.4.apk",
-      "size": 4238031,
-      "sha256": "c4dd94b8d890338f2c09d96398aa6c1233784c82784539612f7ac6e0570442a0",
-      "released_at": "2026-10-28T08:21:09.889Z",
-      "commit": "69adcc2",
+      "version": "0.3.0",
+      "file": "ar-brief-v0.3.0.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/survey/ar-brief-v0.3.0.apk",
+      "size": 4620393,
+      "sha256": "118c21f71a16a1e78dedc4c828a5154eac5e68f1d30875614098bd875c5bf137",
+      "released_at": "2026-11-03T15:36:09.136Z",
+      "commit": "29880ab",
       "history": [
+        {
+          "version": "0.3.0",
+          "file": "ar-brief-v0.3.0.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/survey/ar-brief-v0.3.0.apk",
+          "size": 4620393,
+          "sha256": "118c21f71a16a1e78dedc4c828a5154eac5e68f1d30875614098bd875c5bf137",
+          "released_at": "2026-11-03T15:36:09.136Z",
+          "commit": "29880ab",
+          "hosted": true
+        },
         {
           "version": "0.1.4",
           "file": "ar-brief-v0.1.4.apk",
@@ -42,7 +52,7 @@
           "sha256": "7e4716a3795a093b5dd5c180a3654010b301f05f493d6db1eca8d97f3e02eb75",
           "released_at": "2026-10-28T06:21:20.996Z",
           "commit": "1dd652b",
-          "hosted": true
+          "hosted": false
         },
         {
           "version": "0.1.0",
@@ -57,17 +67,27 @@
       ]
     },
     "textile": {
-      "name": "JET",
-      "tagline": "Jet dyeing machine efficiency and plant electrical survey",
+      "name": "Dye House",
+      "tagline": "Jet dyeing machines: heat lost from surfaces, pump duty and steam traps",
       "icon": "apps/textile/icon.png",
-      "version": "0.1.4",
-      "file": "ar-jet-v0.1.4.apk",
-      "apk_url": "https://ops.arenergyservices.in/apps/apps/textile/ar-jet-v0.1.4.apk",
-      "size": 4415110,
-      "sha256": "6704904ec22e1a21bf718ec899bd03106eb93c702a5c15edbbefe1800f15bb97",
-      "released_at": "2026-10-28T08:25:06.632Z",
-      "commit": "b0967f2",
+      "version": "0.3.0",
+      "file": "ar-dye-house-v0.3.0.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/textile/ar-dye-house-v0.3.0.apk",
+      "size": 5364528,
+      "sha256": "910e0fea67a1b53c2fad9ab6f2c511989d34295218db710388082fc489a366f0",
+      "released_at": "2026-11-03T15:40:43.485Z",
+      "commit": "85edd17",
       "history": [
+        {
+          "version": "0.3.0",
+          "file": "ar-dye-house-v0.3.0.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/textile/ar-dye-house-v0.3.0.apk",
+          "size": 5364528,
+          "sha256": "910e0fea67a1b53c2fad9ab6f2c511989d34295218db710388082fc489a366f0",
+          "released_at": "2026-11-03T15:40:43.485Z",
+          "commit": "85edd17",
+          "hosted": true
+        },
         {
           "version": "0.1.4",
           "file": "ar-jet-v0.1.4.apk",
@@ -96,7 +116,7 @@
           "sha256": "2fd29c32f1279358f2b1bca7deddf49fa44baa89b97892039340c89028a9008d",
           "released_at": "2026-10-28T06:16:34.749Z",
           "commit": "e829754",
-          "hosted": true
+          "hosted": false
         },
         {
           "version": "0.1.0",
@@ -111,17 +131,27 @@
       ]
     },
     "pump": {
-      "name": "Pump Testing",
-      "tagline": "Pump performance testing — Transit and Doppler flow meters",
+      "name": "Hydro Flow",
+      "tagline": "Pump duty point and efficiency from ultrasonic flow readings",
       "icon": "apps/pump/icon.png",
-      "version": "0.1.4",
-      "file": "ar-pump-testing-v0.1.4.apk",
-      "apk_url": "https://ops.arenergyservices.in/apps/apps/pump/ar-pump-testing-v0.1.4.apk",
-      "size": 4185142,
-      "sha256": "d642ea95531112dea3b24ee03851adb5c5d9074ecf905aae33636f8422dae30a",
-      "released_at": "2026-10-28T08:28:38.534Z",
-      "commit": "21cea0c",
+      "version": "0.3.0",
+      "file": "ar-hydro-flow-v0.3.0.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/pump/ar-hydro-flow-v0.3.0.apk",
+      "size": 4630260,
+      "sha256": "231e5815712d95d1847cad5e26b1200157e5a9b8df7d3c36b8ea2cb781f5010b",
+      "released_at": "2026-11-03T15:43:45.450Z",
+      "commit": "4bb5d51",
       "history": [
+        {
+          "version": "0.3.0",
+          "file": "ar-hydro-flow-v0.3.0.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/pump/ar-hydro-flow-v0.3.0.apk",
+          "size": 4630260,
+          "sha256": "231e5815712d95d1847cad5e26b1200157e5a9b8df7d3c36b8ea2cb781f5010b",
+          "released_at": "2026-11-03T15:43:45.450Z",
+          "commit": "4bb5d51",
+          "hosted": true
+        },
         {
           "version": "0.1.4",
           "file": "ar-pump-testing-v0.1.4.apk",
@@ -150,7 +180,7 @@
           "sha256": "0a6b06a4aabf26256dabf93856c5fa37da4084ed08ad43d06ec0de9021831d40",
           "released_at": "2026-10-28T06:17:23.193Z",
           "commit": "64d2931",
-          "hosted": true
+          "hosted": false
         },
         {
           "version": "0.1.0",
@@ -166,16 +196,26 @@
     },
     "air": {
       "name": "Air Findings",
-      "tagline": "Compressed air audit — compressor efficiency, FAD and leak tests",
+      "tagline": "Compressors: free air delivery, pump-up test, leaks and specific power",
       "icon": "apps/air/icon.png",
-      "version": "0.2.4",
-      "file": "ar-air-findings-v0.2.4.apk",
-      "apk_url": "https://ops.arenergyservices.in/apps/apps/air/ar-air-findings-v0.2.4.apk",
-      "size": 4471463,
-      "sha256": "89378a3b73c1b552529f39438ce0d2de18f17f6b2ed1dd1dba4faf6ea562e0ed",
-      "released_at": "2026-10-28T08:32:19.382Z",
-      "commit": "c4eac4c",
+      "version": "0.3.0",
+      "file": "ar-air-findings-v0.3.0.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/air/ar-air-findings-v0.3.0.apk",
+      "size": 5006322,
+      "sha256": "b398f12870df8a47f6116edb02846102138dd434455c5133b7d84b10d65b2592",
+      "released_at": "2026-11-03T15:42:13.176Z",
+      "commit": "1ac906d",
       "history": [
+        {
+          "version": "0.3.0",
+          "file": "ar-air-findings-v0.3.0.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/air/ar-air-findings-v0.3.0.apk",
+          "size": 5006322,
+          "sha256": "b398f12870df8a47f6116edb02846102138dd434455c5133b7d84b10d65b2592",
+          "released_at": "2026-11-03T15:42:13.176Z",
+          "commit": "1ac906d",
+          "hosted": true
+        },
         {
           "version": "0.2.4",
           "file": "ar-air-findings-v0.2.4.apk",
@@ -204,7 +244,7 @@
           "sha256": "e39a36084298380a8a6220bd6757b0f07ba4d4f68305d9df1dd299faa537583e",
           "released_at": "2026-10-28T06:18:26.701Z",
           "commit": "063b23c",
-          "hosted": true
+          "hosted": false
         },
         {
           "version": "0.2.0",
@@ -220,16 +260,26 @@
     },
     "heat": {
       "name": "Boiler & Fuel",
-      "tagline": "Boiler and thermic fluid heater efficiency — direct and indirect methods",
+      "tagline": "Steam boilers and thermic fluid heaters: direct and indirect efficiency, flue gas",
       "icon": "apps/heat/icon.png",
-      "version": "0.1.4",
-      "file": "ar-boiler-fuel-v0.1.4.apk",
-      "apk_url": "https://ops.arenergyservices.in/apps/apps/heat/ar-boiler-fuel-v0.1.4.apk",
-      "size": 4844272,
-      "sha256": "7fe5c858fd3ea457cfb6afd7df5360f6da9787903a4004524e6277cacf74d744",
-      "released_at": "2026-10-28T08:36:08.869Z",
-      "commit": "2075f99",
+      "version": "0.3.0",
+      "file": "ar-boiler-fuel-v0.3.0.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/heat/ar-boiler-fuel-v0.3.0.apk",
+      "size": 5282970,
+      "sha256": "3f0dca7e3b423dd317cad3c34e89a3b121b978eae5e5f98f26a3b074abb48883",
+      "released_at": "2026-11-03T15:39:11.493Z",
+      "commit": "a0d7821",
       "history": [
+        {
+          "version": "0.3.0",
+          "file": "ar-boiler-fuel-v0.3.0.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/heat/ar-boiler-fuel-v0.3.0.apk",
+          "size": 5282970,
+          "sha256": "3f0dca7e3b423dd317cad3c34e89a3b121b978eae5e5f98f26a3b074abb48883",
+          "released_at": "2026-11-03T15:39:11.493Z",
+          "commit": "a0d7821",
+          "hosted": true
+        },
         {
           "version": "0.1.4",
           "file": "ar-boiler-fuel-v0.1.4.apk",
@@ -258,7 +308,7 @@
           "sha256": "e9412beac0d3c83c6d656bcbefe57bdf1554e9ecad0ce56b37d392bad2bc2830",
           "released_at": "2026-10-28T06:19:22.951Z",
           "commit": "555503e",
-          "hosted": true
+          "hosted": false
         },
         {
           "version": "0.1.0",
@@ -273,17 +323,27 @@
       ]
     },
     "cool": {
-      "name": "AHU & Cooling",
-      "tagline": "AC, chiller, AHU and cooling-tower performance",
+      "name": "Cool Zone",
+      "tagline": "Chillers, AHUs, split ACs and cooling towers: kW per TR and approach",
       "icon": "apps/cool/icon.png",
-      "version": "0.2.4",
-      "file": "ar-ahu-cooling-v0.2.4.apk",
-      "apk_url": "https://ops.arenergyservices.in/apps/apps/cool/ar-ahu-cooling-v0.2.4.apk",
-      "size": 4675902,
-      "sha256": "3ac1ac72fcb6717db9bfaa50f296afcce3203fd5968478c8c0a322e87175da3c",
-      "released_at": "2026-10-28T08:39:13.995Z",
-      "commit": "4d84476",
+      "version": "0.3.0",
+      "file": "ar-cool-zone-v0.3.0.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/cool/ar-cool-zone-v0.3.0.apk",
+      "size": 4962975,
+      "sha256": "5d788dc30cf5ea55ea8f5f64c96c2ce52c132dfd75884007286886bedf3c6b7d",
+      "released_at": "2026-11-03T15:45:19.030Z",
+      "commit": "fabe3e9",
       "history": [
+        {
+          "version": "0.3.0",
+          "file": "ar-cool-zone-v0.3.0.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/cool/ar-cool-zone-v0.3.0.apk",
+          "size": 4962975,
+          "sha256": "5d788dc30cf5ea55ea8f5f64c96c2ce52c132dfd75884007286886bedf3c6b7d",
+          "released_at": "2026-11-03T15:45:19.030Z",
+          "commit": "fabe3e9",
+          "hosted": true
+        },
         {
           "version": "0.2.4",
           "file": "ar-ahu-cooling-v0.2.4.apk",
@@ -312,7 +372,7 @@
           "sha256": "af9ae019149e87ae7f6a3f5effb034ae4968bcb867136154fffd12ea2e9a2e28",
           "released_at": "2026-10-28T06:20:15.981Z",
           "commit": "9821914",
-          "hosted": true
+          "hosted": false
         },
         {
           "version": "0.2.0",
@@ -327,17 +387,27 @@
       ]
     },
     "motor": {
-      "name": "MLA",
-      "tagline": "Motor load analysis: load factor, efficiency, unbalance, thermal loss and long-term monitoring",
+      "name": "Motor Pulse",
+      "tagline": "Motor loading, efficiency, voltage unbalance and long-term logging",
       "icon": "apps/motor/icon.png",
-      "version": "0.1.3",
-      "file": "ar-mla-v0.1.3.apk",
-      "apk_url": "https://ops.arenergyservices.in/apps/apps/motor/ar-mla-v0.1.3.apk",
-      "size": 4799646,
-      "sha256": "b7a2bd6f078d6b1687ef204682067bf12c6076c418ca3f92bd63048b1f90d80d",
-      "released_at": "2026-10-29T12:27:29.450Z",
-      "commit": "b860b50",
+      "version": "0.3.0",
+      "file": "ar-motor-pulse-v0.3.0.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/motor/ar-motor-pulse-v0.3.0.apk",
+      "size": 5162252,
+      "sha256": "93341a587b08cc2a778a976d377a9b7cb4a41b4cbff116c7a3b4cb0b6526e5ff",
+      "released_at": "2026-11-03T15:37:41.110Z",
+      "commit": "a5d1523",
       "history": [
+        {
+          "version": "0.3.0",
+          "file": "ar-motor-pulse-v0.3.0.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/motor/ar-motor-pulse-v0.3.0.apk",
+          "size": 5162252,
+          "sha256": "93341a587b08cc2a778a976d377a9b7cb4a41b4cbff116c7a3b4cb0b6526e5ff",
+          "released_at": "2026-11-03T15:37:41.110Z",
+          "commit": "a5d1523",
+          "hosted": true
+        },
         {
           "version": "0.1.3",
           "file": "ar-mla-v0.1.3.apk",
@@ -366,7 +436,7 @@
           "sha256": "a4ae58e919729e36a7b5f4a1abe3e31bad9981220d6063d119d16257fb3ac75d",
           "released_at": "2026-10-29T12:23:57.965Z",
           "commit": "0a3200e",
-          "hosted": true
+          "hosted": false
         },
         {
           "version": "0.1.0",
@@ -377,6 +447,78 @@
           "released_at": "2026-10-29T12:17:18.522Z",
           "commit": "5675abc",
           "hosted": false
+        }
+      ]
+    },
+    "dryer": {
+      "name": "Dryer Heat",
+      "tagline": "Dryer heat and mass balance, thermal efficiency and steam per kg of product",
+      "icon": "apps/dryer/icon.png",
+      "version": "0.1.0",
+      "file": "ar-dryer-heat-v0.1.0.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/dryer/ar-dryer-heat-v0.1.0.apk",
+      "size": 4714790,
+      "sha256": "e75fb415adab66b24b4b2762f8f1b5f4672b5cc5b9cf25b102d435c56d509bbb",
+      "released_at": "2026-11-03T15:34:39.420Z",
+      "commit": "128bf52",
+      "history": [
+        {
+          "version": "0.1.0",
+          "file": "ar-dryer-heat-v0.1.0.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/dryer/ar-dryer-heat-v0.1.0.apk",
+          "size": 4714790,
+          "sha256": "e75fb415adab66b24b4b2762f8f1b5f4672b5cc5b9cf25b102d435c56d509bbb",
+          "released_at": "2026-11-03T15:34:39.420Z",
+          "commit": "128bf52",
+          "hosted": true
+        }
+      ]
+    },
+    "light": {
+      "name": "Lux Survey",
+      "tagline": "Lux readings on a grid, room index, lighting power density and ILER",
+      "icon": "apps/light/icon.png",
+      "version": "0.1.0",
+      "file": "ar-lux-survey-v0.1.0.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/light/ar-lux-survey-v0.1.0.apk",
+      "size": 4717819,
+      "sha256": "2250a98588e971988aed4ce2725c260526089ceb7dce9ba9c702efa696cff09b",
+      "released_at": "2026-11-03T15:33:11.649Z",
+      "commit": "ba4d130",
+      "history": [
+        {
+          "version": "0.1.0",
+          "file": "ar-lux-survey-v0.1.0.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/light/ar-lux-survey-v0.1.0.apk",
+          "size": 4717819,
+          "sha256": "2250a98588e971988aed4ce2725c260526089ceb7dce9ba9c702efa696cff09b",
+          "released_at": "2026-11-03T15:33:11.649Z",
+          "commit": "ba4d130",
+          "hosted": true
+        }
+      ]
+    },
+    "xmer": {
+      "name": "Trafo Check",
+      "tagline": "Transformer no-load and load losses, efficiency and IS 1180 star rating",
+      "icon": "apps/xmer/icon.png",
+      "version": "0.1.0",
+      "file": "ar-trafo-check-v0.1.0.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/xmer/ar-trafo-check-v0.1.0.apk",
+      "size": 4755056,
+      "sha256": "f1b283de07343156730a681fe77247bd7b6e9216d7002e003936bf62e5d83831",
+      "released_at": "2026-11-03T15:31:45.785Z",
+      "commit": "5089648",
+      "history": [
+        {
+          "version": "0.1.0",
+          "file": "ar-trafo-check-v0.1.0.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/xmer/ar-trafo-check-v0.1.0.apk",
+          "size": 4755056,
+          "sha256": "f1b283de07343156730a681fe77247bd7b6e9216d7002e003936bf62e5d83831",
+          "released_at": "2026-11-03T15:31:45.785Z",
+          "commit": "5089648",
+          "hosted": true
         }
       ]
     }
