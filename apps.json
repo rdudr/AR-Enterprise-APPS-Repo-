@@ -1,19 +1,29 @@
 {
   "$comment": "Written by tools/publish.mjs. Installed AR apps read apps[<code>].version and apk_url to offer updates.",
-  "updated_at": "2026-11-03T15:45:19.030Z",
+  "updated_at": "2026-12-08T13:44:51.689Z",
   "apps": {
     "survey": {
       "name": "BRIEF",
       "tagline": "Site walk-through: panels, motors, APFC, name-plates and energy sources",
       "icon": "apps/survey/icon.png",
-      "version": "0.3.0",
-      "file": "ar-brief-v0.3.0.apk",
-      "apk_url": "https://ops.arenergyservices.in/apps/apps/survey/ar-brief-v0.3.0.apk",
-      "size": 4620393,
-      "sha256": "118c21f71a16a1e78dedc4c828a5154eac5e68f1d30875614098bd875c5bf137",
-      "released_at": "2026-11-03T15:36:09.136Z",
-      "commit": "29880ab",
+      "version": "0.3.1",
+      "file": "ar-brief-v0.3.1.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/survey/ar-brief-v0.3.1.apk",
+      "size": 4894606,
+      "sha256": "ffd78f34b114eb94abf864ffeac095b35499d007863b523c224bc66cd3fbfb2a",
+      "released_at": "2026-12-08T13:42:03.100Z",
+      "commit": "8f30299",
       "history": [
+        {
+          "version": "0.3.1",
+          "file": "ar-brief-v0.3.1.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/survey/ar-brief-v0.3.1.apk",
+          "size": 4894606,
+          "sha256": "ffd78f34b114eb94abf864ffeac095b35499d007863b523c224bc66cd3fbfb2a",
+          "released_at": "2026-12-08T13:42:03.100Z",
+          "commit": "8f30299",
+          "hosted": true
+        },
         {
           "version": "0.3.0",
           "file": "ar-brief-v0.3.0.apk",
@@ -42,7 +52,7 @@
           "sha256": "c2430477759f4adbe57fe984249317bf948e011df82d41802b3cae62cabde4be",
           "released_at": "2026-10-28T06:52:49.323Z",
           "commit": "eecca73",
-          "hosted": true
+          "hosted": false
         },
         {
           "version": "0.1.2",
@@ -70,14 +80,24 @@
       "name": "Dye House",
       "tagline": "Jet dyeing machines: heat lost from surfaces, pump duty and steam traps",
       "icon": "apps/textile/icon.png",
-      "version": "0.3.0",
-      "file": "ar-dye-house-v0.3.0.apk",
-      "apk_url": "https://ops.arenergyservices.in/apps/apps/textile/ar-dye-house-v0.3.0.apk",
-      "size": 5364528,
-      "sha256": "910e0fea67a1b53c2fad9ab6f2c511989d34295218db710388082fc489a366f0",
-      "released_at": "2026-11-03T15:40:43.485Z",
-      "commit": "85edd17",
+      "version": "0.3.1",
+      "file": "ar-dye-house-v0.3.1.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/textile/ar-dye-house-v0.3.1.apk",
+      "size": 5387207,
+      "sha256": "2b8f2557f776f29b339cceb736ecc9092b3f6649588f6c779903c12b6819e4ad",
+      "released_at": "2026-12-08T13:43:32.016Z",
+      "commit": "c9e8119",
       "history": [
+        {
+          "version": "0.3.1",
+          "file": "ar-dye-house-v0.3.1.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/textile/ar-dye-house-v0.3.1.apk",
+          "size": 5387207,
+          "sha256": "2b8f2557f776f29b339cceb736ecc9092b3f6649588f6c779903c12b6819e4ad",
+          "released_at": "2026-12-08T13:43:32.016Z",
+          "commit": "c9e8119",
+          "hosted": true
+        },
         {
           "version": "0.3.0",
           "file": "ar-dye-house-v0.3.0.apk",
@@ -106,7 +126,7 @@
           "sha256": "4f2e8ec9247855854ccceb87f80ea970ba349e22d89fcdc4f88087e918c5d4a1",
           "released_at": "2026-10-28T06:54:03.567Z",
           "commit": "d85922b",
-          "hosted": true
+          "hosted": false
         },
         {
           "version": "0.1.2",
@@ -134,14 +154,24 @@
       "name": "Hydro Flow",
       "tagline": "Pump duty point and efficiency from ultrasonic flow readings",
       "icon": "apps/pump/icon.png",
-      "version": "0.3.0",
-      "file": "ar-hydro-flow-v0.3.0.apk",
-      "apk_url": "https://ops.arenergyservices.in/apps/apps/pump/ar-hydro-flow-v0.3.0.apk",
-      "size": 4630260,
-      "sha256": "231e5815712d95d1847cad5e26b1200157e5a9b8df7d3c36b8ea2cb781f5010b",
-      "released_at": "2026-11-03T15:43:45.450Z",
-      "commit": "4bb5d51",
+      "version": "0.3.1",
+      "file": "ar-hydro-flow-v0.3.1.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/pump/ar-hydro-flow-v0.3.1.apk",
+      "size": 4782925,
+      "sha256": "98b1e1da11dcdb1b5e39558a296e124b535f0d879413315f2fe610c411de8ab4",
+      "released_at": "2026-12-08T13:44:51.689Z",
+      "commit": "229d808",
       "history": [
+        {
+          "version": "0.3.1",
+          "file": "ar-hydro-flow-v0.3.1.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/pump/ar-hydro-flow-v0.3.1.apk",
+          "size": 4782925,
+          "sha256": "98b1e1da11dcdb1b5e39558a296e124b535f0d879413315f2fe610c411de8ab4",
+          "released_at": "2026-12-08T13:44:51.689Z",
+          "commit": "229d808",
+          "hosted": true
+        },
         {
           "version": "0.3.0",
           "file": "ar-hydro-flow-v0.3.0.apk",
@@ -170,7 +200,7 @@
           "sha256": "f94f4ccfddbd6651719ab2b8be24c18000adffba63ccbc0cb95438b1838377a6",
           "released_at": "2026-10-28T06:55:58.715Z",
           "commit": "5d0fec0",
-          "hosted": true
+          "hosted": false
         },
         {
           "version": "0.1.2",
@@ -447,6 +477,30 @@
           "released_at": "2026-10-29T12:17:18.522Z",
           "commit": "5675abc",
           "hosted": false
+        }
+      ]
+    },
+    "blower": {
+      "name": "Fan Flow",
+      "tagline": "Fans and blowers: duct traverse, flow, pressure rise, air power and fan efficiency, thermal image",
+      "icon": "apps/blower/icon.png",
+      "version": "0.1.0",
+      "file": "ar-fan-flow-v0.1.0.apk",
+      "apk_url": "https://ops.arenergyservices.in/apps/apps/blower/ar-fan-flow-v0.1.0.apk",
+      "size": 4829357,
+      "sha256": "4de933e31d431306098e9c5eaa0d3c910e8e991b905891d103916ae1739cb0a2",
+      "released_at": "2026-12-08T13:40:34.460Z",
+      "commit": "a05fe9c",
+      "history": [
+        {
+          "version": "0.1.0",
+          "file": "ar-fan-flow-v0.1.0.apk",
+          "apk_url": "https://ops.arenergyservices.in/apps/apps/blower/ar-fan-flow-v0.1.0.apk",
+          "size": 4829357,
+          "sha256": "4de933e31d431306098e9c5eaa0d3c910e8e991b905891d103916ae1739cb0a2",
+          "released_at": "2026-12-08T13:40:34.460Z",
+          "commit": "a05fe9c",
+          "hosted": true
         }
       ]
     },
